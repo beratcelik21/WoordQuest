@@ -1,0 +1,15 @@
+{
+  "name": "WoordQuest · Hollandaca Kelime Öğren",
+  "short_name": "WoordQuest",
+  "lang": "tr",
+  "description": "A2 ve B1 Hollandaca kelimelerini oyunlarla öğren.",
+  "start_url": "/#ana-sayfa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f7fc",
+  "theme_color": "#5736a4",
+  "icons": [
+    {"src":"/art/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"/art/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
