@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.sites-runtime/
+.site-artifacts/
+*.sqlite*
+.env*
+!.env.example
+*.log
+.DS_Store
+server/*.sqlite
+server/*.sqlite-shm
+server/*.sqlite-wal
+release/
